@@ -1,6 +1,3 @@
-# js-vsystems
-JavaScript library for V Systems
-
 ## Install from npm （recommended)
 
   1. install packages
