@@ -298,7 +298,7 @@ Here we introduce how to use this package installed from npm in detail.
 
     ```javascript
     // tra: your transaction object, acc: your account object, chain: your blockchain object, build them first!
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
 
     async function sendPaymentTx(tx) {
         // const result = await chain.sendPaymentTx(tx);
@@ -333,7 +333,7 @@ Here we introduce how to use this package installed from npm in detail.
 
     ```javascript
     // tra: your transaction object, acc: your account object, chain: your blockchain object, build them first!
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
 
     async function sendLeasingTx(tx) {
         // const result = await chain.sendLeasingTx(tx);
@@ -368,7 +368,7 @@ Here we introduce how to use this package installed from npm in detail.
 
     ```javascript
     // tra: your transaction object, acc: your account object, chain: your blockchain object, build them first!
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
 
     async function sendCancelLeasingTx(tx) {
         // const result = await chain.sendCancelLeasingTx(tx);
@@ -409,7 +409,7 @@ Here we introduce how to use this package installed from npm in detail.
     // tra: your transaction object, acc: your account object, chain: your blockchain object, build them first!
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
     let data_generator = new vsys.TokenContractDataGenerator();
 
     async function sendRegisterContractTx(tx) {
@@ -454,7 +454,7 @@ Here we introduce how to use this package installed from npm in detail.
     // tra: your transaction object, acc: your account object, chain: your blockchain object, build them first!
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
     let data_generator = new vsys.PaymentChannelContractDataGenerator();
  
     async function sendRegisterContractTx(tx) {
@@ -497,7 +497,7 @@ Here we introduce how to use this package installed from npm in detail.
     // tra: your transaction object, acc: your account object, chain: your blockchain object, build them first!
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
     let data_generator = new vsys.LockContractDataGenerator();
 
     async function sendRegisterContractTx(tx) {
@@ -539,7 +539,7 @@ Here we introduce how to use this package installed from npm in detail.
     // tra: your transaction object, acc: your account object, chain: your blockchain object, build them first!
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
     let data_generator = new vsys.NonFungibleTokenContractDataGenerator();
     
     async function sendRegisterContractTx(tx) {
@@ -604,7 +604,7 @@ Here we introduce how to use this package installed from npm in detail.
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
     const constants = vsys.constants;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
     let data_generator = new vsys.TokenContractDataGenerator();
  
     async function sendExecuteContractTx(tx) {
@@ -649,7 +649,7 @@ Here we introduce how to use this package installed from npm in detail.
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
     const constants = vsys.constants;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
     let data_generator = new vsys.TokenContractDataGenerator();
  
     async function sendExecuteContractTx(tx) {
@@ -694,7 +694,7 @@ Here we introduce how to use this package installed from npm in detail.
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
     const constants = vsys.constants;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
     let data_generator = new vsys.TokenContractDataGenerator();
  
     async function sendExecuteContractTx(tx) {
@@ -737,7 +737,7 @@ Here we introduce how to use this package installed from npm in detail.
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
     const constants = vsys.constants;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
     let data_generator = new vsys.TokenContractDataGenerator();
  
     async function sendExecuteContractTx(tx) {
@@ -781,7 +781,7 @@ Here we introduce how to use this package installed from npm in detail.
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
     const constants = vsys.constants;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
 
     async function sendExecuteContractTx(tx) {
         const result = await chain.sendExecuteContractTx(tx);
@@ -826,7 +826,7 @@ Here we introduce how to use this package installed from npm in detail.
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
     const constants = vsys.constants;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
     let data_generator = new vsys.TokenContractDataGenerator();
  
     async function sendExecuteContractTx(tx) {
@@ -872,7 +872,7 @@ Here we introduce how to use this package installed from npm in detail.
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
     const constants = vsys.constants;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
     let data_generator = new vsys.TokenContractDataGenerator();
  
     async function sendExecuteContractTx(tx) {
@@ -919,7 +919,7 @@ Here we introduce how to use this package installed from npm in detail.
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
     const constants = vsys.constants;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
     let data_generator = new vsys.TokenContractDataGenerator();
  
     async function sendExecuteContractTx(tx) {
@@ -966,7 +966,7 @@ Here we introduce how to use this package installed from npm in detail.
     const vsys = require("@virtualeconomy/js-v-sdk");
     const contract_1 = vsys.Contract;
     const constants = vsys.constants;
-    const node_address = "http://test.v.systems:9922"; // change to your node address
+    const node_address = "https://test.v.systems/api"; // change to your node address
     let data_generator = new vsys.TokenContractDataGenerator();
  
     async function sendExecuteContractTx(tx) {
