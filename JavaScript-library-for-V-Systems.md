@@ -1,3 +1,6 @@
+# js-vsystems
+JavaScript library for V Systems
+
 ## Install from npm （recommended)
 
   1. install packages
@@ -924,19 +927,20 @@ Here we introduce how to use this package installed from npm in detail.
         console.log(result);
     }
 
-    // Necessary data for deposit token, use vsys.TokenContractDataGenerator.createDepositData(sender, smart_contract, amount, unity) to generate function_data.
+    // Necessary data for deposit token, use vsys.TokenContractDataGenerator.createDepositData(sender, deposit_contract, amount, unity) to generate function_data.
     let public_key = acc.getPublicKey();
     let sender = "<sender address>"; // acc.getAddress();
     let timestamp = Date.now() * 1e6;
     let amount = "<amount>";
     let unity = "<unity of this token>"; //1e8
-    let smart_contract = "<smart contract id>"; // This contract should be payment channel contract or lock contract
-    let function_data = data_generator.createDepositData(sender, smart_contract, amount, unity);
+    let deposit_contract = "<smart contract id>"; // This contract should be payment channel contract or lock contract
+    let function_data = data_generator.createDepositData(sender, deposit_contract, amount, unity);
     let attachment = "<attachment>";
     let function_index = vsys.getContractFunctionIndex(vsys.ContractType.SPLITTABLE_TOKEN, 'DEPOSIT'); // constants.DEPOSIT_FUNCIDX
-
+    let token_contract = "<contract_id>";
+ 
     // Build contract tx
-    tra.buildExecuteContractTx(public_key, "<contract_id>", function_index, function_data, timestamp, attachment);
+    tra.buildExecuteContractTx(public_key, token_contract, function_index, function_data, timestamp, attachment);
 
     // Get bytes
     let bytes = tra.toBytes();
@@ -971,19 +975,19 @@ Here we introduce how to use this package installed from npm in detail.
         console.log(result);
     }
 
-    // Necessary data for withdraw token, use vsys.TokenContractDataGenerator.createWithdrawData(smart_contract, recipient, amount, unity) to generate function_data.
+    // Necessary data for withdraw token, use vsys.TokenContractDataGenerator.createWithdrawData(withdraw_contract, recipient, amount, unity) to generate function_data.
     let public_key = acc.getPublicKey();
     let recipient = "<recipient address>";
     let timestamp = Date.now() * 1e6;
     let amount = "<amount>";
     let unity = "<unity of this token>"; //1e8
-    let smart_contract = "<smart contract id>"; // This contract should be payment channel contract or lock contract
-    let function_data = data_generator.createWithdrawData(smart_contract, recipient, amount, unity);
+    let withdraw_contract = "<smart contract id>"; // This contract should be payment channel contract or lock contract
+    let function_data = data_generator.createWithdrawData(withdraw_contract, recipient, amount, unity);
     let attachment = "<attachment>";
     let function_index = vsys.getContractFunctionIndex(vsys.ContractType.SPLITTABLE_TOKEN, 'WITHDRAW'); // constants.WITHDRAW_FUNCIDX
-
+    let token_contract = "<contract_id>";
     // Build contract tx
-    tra.buildExecuteContractTx(public_key, "<contract_id>", function_index, function_data, timestamp, attachment);
+    tra.buildExecuteContractTx(public_key, token_contract, function_index, function_data, timestamp, attachment);
 
     // Get bytes
     let bytes = tra.toBytes();
