@@ -79,6 +79,35 @@ Here we introduce how to use this package installed from npm in detail.
     }
     getTxById(chain, "<tx_id>");
 
+    // Get transaction by type
+    // address: wallet address
+    // record_limit: specified number of records to be returned
+    // type: transaction type
+    // offset: specified number of records offset
+    async function getTxByType(chain, address, record_limit, type, offset) {
+        const result = await chain.getTxByType(address, record_limit, type, offset);
+        console.log(result);
+    }
+    getTxByType(chain, "<address>", "<record_limit>", "<type>", "<offset>");
+
+    // Get count of transactions
+    // address: wallet address
+    // type: transaction type
+    async function getTxCount(chain, address, type) {
+        const result = await chain.getTxCount(address, type);
+        console.log(result);
+    }
+    getTxCount(chain, "<address>", "<type>");
+
+    // Get list of active lease transactions
+    // address: wallet address
+    // key: api_key for authorizations
+    async function getActiveLeaseList(chain, address, key) {
+        const result = await chain.getActiveLeaseList(address, key);
+        console.log(result);
+    }
+    getActiveLeaseList(chain, "<address>", "<key>");
+
     // Get unconfirmed transaction by id
     // tx_id: transaction id
     async function getUnconfirmedTxById(chain, tx_id) {
