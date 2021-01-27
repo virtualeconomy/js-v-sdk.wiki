@@ -101,12 +101,13 @@ Here we introduce how to use this package installed from npm in detail.
 
     // Get list of active lease transactions
     // address: wallet address
-    // key: api_key for authorizations
-    async function getActiveLeaseList(chain, address, key) {
-        const result = await chain.getActiveLeaseList(address, key);
+    // key: api_key for authorizations (Use the key to construct the Blockchain object）
+    var chain = new vsys.Blockchain(node_address, network_byte, key);
+    async function getActiveLeaseList(chain, address) {
+        const result = await chain.getActiveLeaseList(address);
         console.log(result);
     }
-    getActiveLeaseList(chain, "<address>", "<key>");
+    getActiveLeaseList(chain, "<address>");
 
     // Get unconfirmed transaction by id
     // tx_id: transaction id
