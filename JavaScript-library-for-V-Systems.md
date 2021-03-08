@@ -1,4 +1,3 @@
-[TOC]
 # js-vsystems
 JavaScript library for V Systems
 
