@@ -1154,7 +1154,7 @@ let signature = acc.getSignature(bytes);
 console.log(signature)
 ```
 
-    convert function data base58 to data entry 
+convert function data base58 to data entry 
 
 ```javascript
 // tra: your transaction object, acc: your account object, chain: your blockchain object, build them first!
