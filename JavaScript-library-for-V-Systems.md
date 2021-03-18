@@ -273,6 +273,11 @@ Here we introduce how to use this package installed from npm in detail.
     // Get signature
     let signature = acc.getSignature("<data bytes>");
     console.log(signature);
+    
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
 
     // Check address
     let is_valid_address = acc.checkAddress("<address>");
@@ -347,6 +352,11 @@ Here we introduce how to use this package installed from npm in detail.
     // Get signature
     let signature = acc.getSignature(bytes);
 
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
+
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
 
@@ -382,6 +392,11 @@ Here we introduce how to use this package installed from npm in detail.
     // Get signature
     let signature = acc.getSignature(bytes);
 
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
+
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
 
@@ -416,6 +431,11 @@ Here we introduce how to use this package installed from npm in detail.
 
     // Get signature
     let signature = acc.getSignature(bytes);
+
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
 
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
@@ -466,6 +486,11 @@ Here we introduce how to use this package installed from npm in detail.
     // Get signature
     let signature = acc.getSignature(bytes);
 
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
+
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
 
@@ -508,6 +533,11 @@ Here we introduce how to use this package installed from npm in detail.
 
     // Get signature
     let signature = acc.getSignature(bytes);
+
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
 
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
@@ -552,6 +582,11 @@ Here we introduce how to use this package installed from npm in detail.
     // Get signature
     let signature = acc.getSignature(bytes);
 
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
+
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
 
@@ -592,6 +627,11 @@ Here we introduce how to use this package installed from npm in detail.
 
     // Get signature
     let signature = acc.getSignature(bytes);
+
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
 
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
@@ -660,6 +700,11 @@ Here we introduce how to use this package installed from npm in detail.
     // Get signature
     let signature = acc.getSignature(bytes);
 
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
+
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
 
@@ -705,6 +750,11 @@ Here we introduce how to use this package installed from npm in detail.
     // Get signature
     let signature = acc.getSignature(bytes);
 
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
+
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
 
@@ -749,6 +799,11 @@ Here we introduce how to use this package installed from npm in detail.
     // Get signature
     let signature = acc.getSignature(bytes);
 
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
+
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
 
@@ -791,6 +846,11 @@ Here we introduce how to use this package installed from npm in detail.
 
     // Get signature
     let signature = acc.getSignature(bytes);
+
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
 
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
@@ -836,6 +896,11 @@ Here we introduce how to use this package installed from npm in detail.
 
     // Get signature
     let signature = acc.getSignature(bytes);
+
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
 
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
@@ -883,6 +948,11 @@ Here we introduce how to use this package installed from npm in detail.
     // Get signature
     let signature = acc.getSignature(bytes);
 
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
+
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
 
@@ -929,6 +999,11 @@ Here we introduce how to use this package installed from npm in detail.
 
     // Get signature
     let signature = acc.getSignature(bytes);
+
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
 
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
@@ -978,6 +1053,11 @@ Here we introduce how to use this package installed from npm in detail.
     // Get signature
     let signature = acc.getSignature(bytes);
 
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
+
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
 
@@ -1024,6 +1104,11 @@ Here we introduce how to use this package installed from npm in detail.
 
     // Get signature
     let signature = acc.getSignature(bytes);
+
+    // Verify signature
+    const crypto = vsys.Crypto;
+    let verify_signature_result = crypto.verifySignature("<data bytes>", "<signature>", "<public key>")
+    console.log(verify_signature_result)
 
     // Get json for sending tx
     let send_tx = tra.toJsonForSendingTx(signature);
