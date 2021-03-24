@@ -185,3 +185,12 @@ var input_int = 300
 var arr = convert.longToByteArray(input_int)
 console.log(arr)
 ```
+
+convert string to bytes
+```javascript
+const vsys = require("@virtualeconomy/js-v-sdk");
+const convert = vsys.Convert;
+var input_int = "300"
+var arr = convert.stringToByteArray(input_int)
+console.log(arr)
+```
