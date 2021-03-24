@@ -149,3 +149,39 @@ console.log(parse_function_data)
 1: Object {data: BigNumber {s: 1, e: 10, c: [10000000000]}, type: 3}
 */
 ```
+
+convert boolean to bytes
+```javascript
+const vsys = require("@virtualeconomy/js-v-sdk");
+const convert = vsys.Convert;
+var input_int = false
+var arr = convert.booleanToBytes(input_int)
+console.log(arr)
+```
+
+convert short to bytes
+```javascript
+const vsys = require("@virtualeconomy/js-v-sdk");
+const convert = vsys.Convert;
+var input_int = 300
+var arr = convert.shortToByteArray(input_int)
+console.log(arr)
+```
+
+convert int32 to bytes
+```javascript
+const vsys = require("@virtualeconomy/js-v-sdk");
+const convert = vsys.Convert;
+var input_int = 300
+var arr = convert.idxToByteArray(input_int)
+console.log(arr)
+```
+
+convert long to bytes
+```javascript
+const vsys = require("@virtualeconomy/js-v-sdk");
+const convert = vsys.Convert;
+var input_int = 300
+var arr = convert.longToByteArray(input_int)
+console.log(arr)
+```
