@@ -64,11 +64,11 @@ const network_byte = constants.TESTNET_BYTE;
 let chain = new vsys.Blockchain(node_address, network_byte);
 
 async function getContractData(chain, contract_id, state_index, data_type, data) {
-    const result = await chain.getContractData(contract_id,    state_index, data_type, data);
+    const result = await chain.getContractData(contract_id, state_index, data_type, data);
     return result;
 }
 
-let contractData = getContractData(chain, "<contract_id>", "<state_index>", "<state_index>", "<data>")
+let contractData = getContractData(chain, "<contract_id>", "<state_index>", "<data_type>", "<data>")
 console.log(contractData)
 ```
     
