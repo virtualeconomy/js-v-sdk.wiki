@@ -1,5 +1,3 @@
-# How to Encrypt and Decrypt a message
-
 ## Overview
 
 This page shows you how to use the receiver's public key to encrypt an "anonymous" message and decrypt that encrypted message with the private key
