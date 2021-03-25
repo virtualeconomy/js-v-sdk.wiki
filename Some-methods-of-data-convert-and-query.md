@@ -194,3 +194,39 @@ var input_int = "300"
 var arr = convert.stringToByteArray(input_int)
 console.log(arr)
 ```
+
+convert bytes to short
+```javascript
+const vsys = require("@virtualeconomy/js-v-sdk");
+const convert = vsys.Convert;
+var bytes = [1, 44]
+var short = convert.byteArrayToShort(bytes)
+console.log(short)
+```
+
+convert bytes to int32
+```javascript
+const vsys = require("@virtualeconomy/js-v-sdk");
+const convert = vsys.Convert;
+var bytes = [0, 0, 1, 44]
+var int32 = convert.byteArrayToInt(bytes)
+console.log(short)
+```
+
+convert bytes to long
+```javascript
+const vsys = require("@virtualeconomy/js-v-sdk");
+const convert = vsys.Convert;
+var bytes = [0, 0, 0, 0, 0, 0, 1, 44]
+var long = convert.byteArrayToLong(bytes)
+console.log(long)
+```
+
+convert bytes to string
+```javascript
+const vsys = require("@virtualeconomy/js-v-sdk");
+const convert = vsys.Convert;
+var bytes = [97, 115, 100]
+var str = convert.byteArrayToString(bytes)
+console.log(str)
+```
